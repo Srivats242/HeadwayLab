@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Measure service frequency and estimate the wait experienced by riders arriving at random."
+    />
+    <title>HeadwayLab · Find gaps between buses</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      :root {
+        --accent: #155c86;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <nav>
+        <b><span aria-hidden="true">◩</span> HeadwayLab</b
+        ><a href="https://github.com/Srivats242/HeadwayLab"
+          >Source &amp; tests ↗</a
+        >
+      </nav>
+      <header>
+        <div class="kicker">Transit data engineering</div>
+        <h1>Find gaps between buses</h1>
+        <p>
+          Measure service frequency and estimate the wait experienced by riders
+          arriving at random.
+        </p>
+      </header>
+      <div class="workspace">
+        <section class="editor">
+          <div class="bar">
+            <h2>Input</h2>
+            <button id="sample">Reset sample</button>
+          </div>
+          <p id="guide"></p>
+          <textarea
+            aria-label="Input data"
+            spellcheck="false"
+            id="data"
+          ></textarea>
+          <div class="bar">
+            <input hidden type="file" id="file" /><button id="open">
+              Open file</button
+            ><button class="primary" id="run">Analyze →</button>
+          </div>
+          <small>Processed in this tab · 512 KiB max</small>
+          <div id="error" role="alert"></div>
+        </section>
+        <section id="results">
+          <div class="bar">
+            <h2>Results</h2>
+            <button id="export">Export CSV ↓</button>
+          </div>
+          <div id="stats"></div>
+          <div id="chart"></div>
+          <div class="bar">
+            <input
+              type="search"
+              placeholder="Filter results"
+              aria-label="Filter results"
+              id="search"
+            /><small id="count" role="status"></small>
+          </div>
+          <div class="scroll" tabindex="0" aria-label="Scrollable results">
+            <table>
+              <thead></thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+      <footer>
+        <h2>How to read this</h2>
+        <p id="method"></p>
+        <p id="limit"></p>
+      </footer>
+    </main>
+    <script type="module" src="app.mjs"></script>
+  </body>
+</html>
