@@ -200,3 +200,4 @@
 {"name":"service day 199 with 9 intervals","input":"route,departure\nR,24:09:56\nR,25:33:04\nR,25:09:31\nR,25:24:53\nR,23:48:44\nR,23:27:37\nR,24:39:45\nR,23:03:10\nR,26:01:23\nR,24:57:07","expect":{"intervals":[1467,1267,1272,1789,1042,744,922,491,1699],"maxGap":1789}}
 {"name":"service day 200 with 2 intervals","input":"route,departure\nR,20:41:29\nR,21:10:13\nR,20:38:55","expect":{"intervals":[154,1724],"maxGap":1724}}
 {"name":"service day 201 with 3 intervals","input":"route,departure\nR,22:43:46\nR,22:19:13\nR,22:53:44\nR,22:32:46","expect":{"intervals":[813,660,598],"maxGap":813}}
+{"name":"service day 202 with 4 intervals","input":"route,departure\nR,23:16:18\nR,22:19:33\nR,22:38:22\nR,22:11:08\nR,22:50:06","expect":{"intervals":[505,1129,704,1572],"maxGap":1572}}
