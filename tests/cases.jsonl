@@ -1,1 +1,2 @@
 {"name":"service day 0 with 2 intervals","input":"route,departure\nR,21:08:54\nR,21:22:26\nR,20:46:00","expect":{"intervals":[1374,812],"maxGap":1374}}
+{"name":"service day 1 with 3 intervals","input":"route,departure\nR,22:40:42\nR,22:33:38\nR,22:25:14\nR,22:56:46","expect":{"intervals":[504,424,964],"maxGap":964}}
