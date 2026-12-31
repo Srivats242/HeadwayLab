@@ -172,3 +172,4 @@
 {"name":"service day 171 with 5 intervals","input":"route,departure\nR,22:05:40\nR,20:56:00\nR,21:25:24\nR,21:27:33\nR,21:58:41\nR,21:39:11","expect":{"intervals":[1764,129,698,1170,419],"maxGap":1764}}
 {"name":"service day 172 with 6 intervals","input":"route,departure\nR,20:57:44\nR,19:37:00\nR,19:51:21\nR,20:45:03\nR,20:04:44\nR,20:22:58\nR,19:43:29","expect":{"intervals":[389,472,803,1094,1325,761],"maxGap":1325}}
 {"name":"service day 173 with 7 intervals","input":"route,departure\nR,23:29:14\nR,23:38:13\nR,22:20:16\nR,24:05:38\nR,23:04:14\nR,23:26:09\nR,22:37:51\nR,22:25:15","expect":{"intervals":[299,756,1583,1315,185,539,1645],"maxGap":1645}}
+{"name":"service day 174 with 8 intervals","input":"route,departure\nR,23:29:12\nR,23:14:57\nR,25:42:02\nR,25:12:51\nR,25:06:03\nR,23:43:11\nR,24:35:21\nR,25:18:51\nR,24:09:29","expect":{"intervals":[855,839,1578,1552,1842,408,360,1391],"maxGap":1842}}
