@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 284" width="1000" height="284" role="img"><title>Green runs more often on average, but riders wait longer</title>
+<rect x="0" y="0" width="1000" height="284" fill="#112138" rx="16"/>
+<text x="32" y="37" fill="#60e1c4" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="700">HEADWAYLAB    /    MINUTES SINCE FIRST DEPARTURE  /  SAMPLE SCHEDULE</text>
+<text x="32" y="78" fill="#eff6ff" font-size="30" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="700">Green runs more often on average, but riders wait longer</text>
+<text x="32" y="146" fill="#eff6ff" font-size="22" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="700">Green</text>
+<rect x="150" y="137" width="550" height="6" fill="#253b56" rx="6"/>
+<rect x="143" y="133" width="14" height="14" fill="#60e1c4" rx="7"/>
+<rect x="223" y="133" width="14" height="14" fill="#60e1c4" rx="7"/>
+<text x="190" y="126" fill="#b3c6de" font-size="17" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="500">8m</text>
+<rect x="343" y="133" width="14" height="14" fill="#60e1c4" rx="7"/>
+<text x="290" y="126" fill="#b3c6de" font-size="17" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="500">12m</text>
+<rect x="693" y="133" width="14" height="14" fill="#60e1c4" rx="7"/>
+<text x="525" y="126" fill="#ffc176" font-size="17" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="500">35m</text>
+<text x="962" y="146" fill="#eff6ff" font-size="20" font-family="Arial, Helvetica, sans-serif" text-anchor="end" font-weight="700">13.03 min avg. wait</text>
+<text x="32" y="228" fill="#eff6ff" font-size="22" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="700">Blue</text>
+<rect x="150" y="219" width="400" height="6" fill="#253b56" rx="6"/>
+<rect x="143" y="215" width="14" height="14" fill="#90bdff" rx="7"/>
+<rect x="343" y="215" width="14" height="14" fill="#90bdff" rx="7"/>
+<text x="250" y="208" fill="#b3c6de" font-size="17" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="500">20m</text>
+<rect x="543" y="215" width="14" height="14" fill="#90bdff" rx="7"/>
+<text x="450" y="208" fill="#b3c6de" font-size="17" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="500">20m</text>
+<text x="962" y="228" fill="#eff6ff" font-size="20" font-family="Arial, Helvetica, sans-serif" text-anchor="end" font-weight="700">10.00 min avg. wait</text>
+<text x="150" y="264" fill="#b3c6de" font-size="17" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="500">Each dot marks a departure. Labels show the gap to the next bus.</text>
+</svg>
